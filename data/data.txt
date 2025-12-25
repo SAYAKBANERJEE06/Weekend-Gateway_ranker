@@ -1,0 +1,6 @@
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("saketk511/travel-dataset-guide-to-indias-must-see-places")
+
+print("Path to dataset files:", path)
